@@ -1,0 +1,129 @@
+╔═══════════════════════════════════════════════════════════╗
+║   WHY YOU'RE GETTING 404 ERROR - AND HOW TO FIX IT      ║
+╚═══════════════════════════════════════════════════════════╝
+
+✅ All files are committed locally
+✅ All files are properly organized
+✅ Mobile and desktop optimizations complete
+
+❌ FILES ARE NOT ON GITHUB YET!
+
+That's why you get 404 error - GitHub has nothing to serve.
+
+═══════════════════════════════════════════════════════════
+  TO FIX THE 404 ERROR - DO THESE 3 STEPS:
+═══════════════════════════════════════════════════════════
+
+STEP 1: Add GitHub Repository
+───────────────────────────────────────────────────────────
+
+Run this command (replace with YOUR actual repository URL):
+
+  git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+
+Example:
+  git remote add origin https://github.com/andrewm/kw-wizards.git
+
+
+STEP 2: Push Files to GitHub
+───────────────────────────────────────────────────────────
+
+  git push -u origin main
+
+This uploads ALL your files to GitHub.
+You may need to enter your GitHub username and password/token.
+
+
+STEP 3: Enable GitHub Pages
+───────────────────────────────────────────────────────────
+
+1. Go to: https://github.com/YOUR-USERNAME/YOUR-REPO-NAME
+2. Click "Settings" tab
+3. Click "Pages" in left sidebar
+4. Under "Source":
+   - Branch: select "main"
+   - Folder: select "/ (root)"
+5. Click "Save"
+6. Under "Custom domain": type "kw-wizards.ca"
+7. Click "Save"
+8. Check "Enforce HTTPS" (after DNS propagates)
+
+
+═══════════════════════════════════════════════════════════
+  AFTER PUSHING - WHAT HAPPENS:
+═══════════════════════════════════════════════════════════
+
+✓ GitHub receives your files (1 minute)
+✓ GitHub Pages builds your site (2-5 minutes)  
+✓ Site becomes live at temporary URL (5-10 minutes)
+✓ Custom domain works (15-30 minutes if DNS configured)
+
+Temporary URL (works immediately):
+  https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/
+
+Final URL (after DNS):
+  https://kw-wizards.ca
+
+
+═══════════════════════════════════════════════════════════
+  QUICK CHECK - IS IT WORKING?
+═══════════════════════════════════════════════════════════
+
+After pushing, check:
+
+1. Files on GitHub:
+   Go to your repo → you should see index.html, css/, js/, etc.
+
+2. GitHub Pages:
+   Settings → Pages → should show "Your site is published"
+
+3. Test the site:
+   Visit the GitHub.io URL first (works before custom domain)
+
+
+═══════════════════════════════════════════════════════════
+  CURRENT STATUS:
+═══════════════════════════════════════════════════════════
+
+✅ index.html - exists and ready
+✅ CNAME file - contains "kw-wizards.ca"
+✅ css/ directory - has mobile-fixes.css
+✅ js/ directory - has mobile-fixes.js  
+✅ images/ directory - has all images
+✅ All paths are relative - will work on GitHub
+✅ All files committed to git
+
+❌ NOT on GitHub yet - need to push!
+
+
+═══════════════════════════════════════════════════════════
+  THE ONE COMMAND YOU NEED TO KNOW YOUR REPO URL:
+═══════════════════════════════════════════════════════════
+
+If you created the repo on GitHub already:
+  - Go to your repository
+  - Click green "Code" button
+  - Copy the HTTPS URL
+  - It looks like: https://github.com/USERNAME/REPO.git
+
+
+═══════════════════════════════════════════════════════════
+  IF YOU HAVEN'T CREATED THE GITHUB REPO YET:
+═══════════════════════════════════════════════════════════
+
+1. Go to: https://github.com/new
+2. Repository name: Kitchener-Waterloo-Wizards
+3. Make it Public (required for free GitHub Pages)
+4. DON'T add README or .gitignore
+5. Click "Create repository"
+6. Copy the repository URL shown
+7. Run: git remote add origin [paste that URL]
+8. Run: git push -u origin main
+
+
+═══════════════════════════════════════════════════════════
+
+BOTTOM LINE: Your files are perfect and ready.
+             You just need to push them to GitHub!
+
+═══════════════════════════════════════════════════════════
